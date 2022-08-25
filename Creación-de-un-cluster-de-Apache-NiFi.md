@@ -163,4 +163,4 @@ nifi1:  http://nifi1:8080
 nifi2:  http://nifi1:8080
 ~~~
 
-Nota: En caso de no resolver con el nombre, utilice la dirección IPv4de cada servidor,
+Nota: En caso de no resolver con el nombre, utilice la dirección IPv4de cada servidor.
