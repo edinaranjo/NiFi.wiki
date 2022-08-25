@@ -16,4 +16,13 @@ Pasos a seguir:
 
 * **Paso 1:** Instalar el Sistema Operativo CentOS 7
 * **Paso 2:** Actualizar con el comando _yum update -y_
+~~~
+# yum update -y
+~~~
 
+
+* Instalar openjdk 11
+
+~~~
+# yum install java-11-openjdk-devel -y
+~~~
