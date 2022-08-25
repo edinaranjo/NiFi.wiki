@@ -141,3 +141,26 @@ nifi.remote.input.socket.port=10000
 nifi.web.http.host=nifi2
 
 ~~~
+
+* Salir del directorio **conf** e ingresar al directorio **bin** .
+
+* En ambos equipos ejecutar el siguiente comando:
+
+~~~
+./nifi.sh start &
+~~~
+
+* En caso de presentarse algun error, diríjase al directorio **logs** y ejecute el siguiente comando:
+
+~~~
+tail -f nifi-app.log
+~~~
+
+* Si no presenta ingín inconvieniente en el despliegue del clúster, abrá 2 navegadores web y digite lo siguiente en cada uno:
+
+~~~
+nifi1:  http://nifi1:8080
+nifi2:  http://nifi1:8080
+~~~
+
+Nota: En caso de no resolver con el nombre, utilice la dirección IPv4de cada servidor,
