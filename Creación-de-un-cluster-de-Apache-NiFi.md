@@ -7,7 +7,11 @@ Para la creación del cluster se utilizará como Sistema Operativo CentOS 7. La 
 
 
 Los nodos tienen las siguientes direcciones IPv4:
-* nifi1: 192.168.122.10
-* nifi2: 192.168.122.20
 
+* **nifi1:** 192.168.122.10
+* **nifi2:** 192.168.122.20
+
+
+* **Paso 1:** Instalar el Sistema Operativo CentOS 7
+* **Paso 2:** Actualizar con el comando _yum update -y_
 
